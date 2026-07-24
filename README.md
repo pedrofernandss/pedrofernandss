@@ -36,7 +36,7 @@
 
 <h4 align="left">Languages</h4>
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=python,sql,cpp,java,kotlin,ts" height="40" alt="languages" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,kotlin,ts" height="40" alt="languages" />
 </div>
 
 <h4 align="left">Backend, Databases & Frameworks</h4>
