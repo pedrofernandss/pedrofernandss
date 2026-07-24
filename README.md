@@ -22,9 +22,9 @@
 
 <p align="left">
   - 👨‍💻 I'm a Computer Science student at the University of Brasília (UnB)<br>
-  - 🔭 I’m working as a SWE at the Brazilian Federal Court of Accounts (TCU), and Machine Learning Reseracher at Petrobras<br>
+  - 🔭 I’m working as a Data and Machine Learning Engineer at Petrobras<br>
   - 📚 Currently studying Data Structures & Algorithms, Statistic, Machine Learning, and MLOps<br>
-  - ⚡ In my free time, I go to the gym and read Brazilian novels<br>
+  - ⚡ In my free time, I go to the gym and read comics and Brazilian novels<br>
   - 🎯 My goals? Make some impact in the world with my knowlodge
 </p>
 
@@ -36,17 +36,17 @@
 
 <h4 align="left">Languages</h4>
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,python,cpp,ts,sql" height="40" alt="languages" />
+  <img src="https://skillicons.dev/icons?i=python,sql,cpp,java,kotlin,ts" height="40" alt="languages" />
 </div>
 
 <h4 align="left">Backend, Databases & Frameworks</h4>
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,postgres,mongo" height="40" alt="backend" />
+  <img src="https://skillicons.dev/icons?i=fastapi,spring,nodejs,postgres,mongo" height="40" alt="backend" />
 </div>
 
 <h4 align="left">DevOps & Cloud</h4>
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,azure,gcp,terraform,firebase,githubactions" height="40" alt="devops" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,terraform,githubactions" height="40" alt="devops" />
 </div>
 
 <h2 align="left">Latest Blog Posts</h2>
