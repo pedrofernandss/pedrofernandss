@@ -53,5 +53,5 @@
 
 ###
 <!-- BLOG-POST-LIST:START -->
-- [A Reflection on Data Representativeness in Datasets](https://pedrofernandss.github.io/blog/2025/09/blog-post-1/)
+- [A Reflection on Data Representativeness in Datasets](https://pedro-fernandes.dev/blog/2025/09/blog-post-1/)
 <!-- BLOG-POST-LIST:END -->
